@@ -1,0 +1,23 @@
+
+// ✅ Optional: Seed sample data
+router.get('/seed', async (req, res) => {
+  try {
+    const sample = [];
+    for (let i = 1; i <= 12; i++) {
+      sample.push({
+        title: `Sample Item ${i}`,
+        description: `Good condition sample item ${i}.`,
+        price: 1000 + i * 50,
+        images: [`https://picsum.photos/seed/olx${i}/600/400`],
+        category: i % 2 === 0 ? 'Electronics' : 'Furniture',
+        location: ['Mumbai', 'Delhi', 'Bengaluru', 'Chennai'][i % 4],
+      });
+    }
+    await Item.deleteMany({});
+    const inserted = await Item.insertMany(sample);
+    res.json({ msg: 'Seeded', count: inserted.length });
+  } catch (err) {
+    console.error(err);
+    res.status(500).send('Error while seeding');
+  }
+});

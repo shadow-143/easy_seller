@@ -1,0 +1,95 @@
+For user registration:
+Name 
+Email
+password
+Mobile no.
+Otp (for mobile no. verification )
+address
+address proof for identity(like aadhar/pan)
+Profile pic(optional)
+
+For login:
+Name or email or phone no.
+password
+
+after login user name should be displayed on top-right corner
+
+Middle search bar not needed
+
+while adding an item owner name should be displayed on the post after posting the item by the owner.
+and also add a profiles section for user info.
+
+When clicking on the item it should open a fresh page with full details of the item like image, cost, owner name and address and description and date when posted that item.
+
+extending:
+
+extend the search to include category & location filters,
+
+also there should be a profile page for sellers in which they should see the posts they posted and also there should be a chance for deleting post if the item is sold and it should be deleted from db.
+
+remove post an ad link
+
+
+additional :
+chat with seller
+Map location
+
+
+
+
+
+
+
+
+
+
+
+
+Changes:::
+
+
+1.the first one is the item image is not displaying properly in home page after adding an item. Fit the image correctly.
+2.After posting an item, add a small favourite icon while displaying it on home page. If user clicks on it the item should be added into favourite items list.
+3.While handling otp generate a new otp for 30sec while registering .
+4.If possible, update item card ui with more effects.
+5. The Sell button should be at end of the navbar after login successful and also the name should be as Hello, Neelesh.
+6. Also the profile image should be added by the user. If added then that profile pic should be displayed or else default profile image should be displayed.  While mouse is on profile image it is displaying the owner's info . At that time change the mouse pointer as cursor. 
+7.Mainly, when cursor in on profile image, a menu should be open such that it should have three options  
+1.Profilee- it should show the user's info.
+2.Posted items-it should show the items the user posted .
+3.Favourites- in these favourite items should be displayed.
+4.Log out-it should log out the profile and home page should be displayed.
+8.while displaying the user's profile, the user should see the items he added for sale. If item sold, then the user should given a chance to delete the item such that it should delete from db also. 
+9. While making it responsive , for smaller screens hide the name, and only profile image should be displayed.
+
+
+
+
+
+
+
+21-10-25:
+1.after login successful the username is not displaying but when reloading the name is displaying.
+2.The images are not displaying correctly. They weren't fixing to particular div
+3.The images are not displaying in posted items. 
+Also the view and delete options are displaying in profile section . 
+Instead add that view and delete options in posted items section and add edit option to edit the items info and when updating the db also should be updated.
+4.And when clicking favourite item it is displaying in Favourites section. 
+When undoing that option item is removing from favourites section, but it is not updating at home page.
+5.While hovering on favourite icon the cursor should be pointer. 
+6.While searching also the images are not displaying.
+7.Remove random image option in selling item form.
+8.if there are no posted items or favourites it should display No items insteaad of empty page.
+9. And in profile section remove the posted items
+and display the user profile info in detailed manner with some styling 
+and give an option to edit the user info and update that in database.
+
+
+
+
+
+
+
+
+
+
